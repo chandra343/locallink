@@ -1,0 +1,12 @@
+{
+  "name": "locallink",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local device messenger & file transfer",
+  "scripts": {
+    "dev": "pnpm --parallel -r run dev",
+    "build": "pnpm -r run build",
+    "dev:server": "pnpm --filter @locallink/server run dev",
+    "dev:client": "pnpm --filter @locallink/client run dev"
+  }
+}

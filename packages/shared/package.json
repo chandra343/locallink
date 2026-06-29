@@ -1,0 +1,12 @@
+{
+  "name": "@locallink/shared",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "./src/types.ts",
+  "types": "./src/types.ts",
+  "scripts": {
+    "build": "echo 'No build needed for shared types'",
+    "dev": "echo 'No dev needed for shared types'"
+  }
+}
